@@ -114,6 +114,30 @@ namespace hello
 ### 指针类型（Pointer types）
 指针类型变量存储另一种类型的内存地址。C# 中的指针与 C 或 C++ 中的指针有相同的功能。
 
+demo5（char*和string之间的转换）
+<pre>
+using System;
+
+namespace hello
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            string str = "abcd256我哈   weef是的";
+            char[] ch = str.ToCharArray();
+
+            for (int i = 0; i < str.Length; i++)
+            {
+                Console.Write("{0}",ch[i]);
+            }
+            Console.WriteLine();
+            Console.ReadKey();
+        }
+    };
+}
+</pre>
+
 
 
 
