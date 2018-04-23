@@ -52,7 +52,7 @@ namespace RectangleApplication
 </pre>
 
 - C#{0}作用：  
-<body>
+<pre>
 举个例子吧 
 int a=1+1;
 int b=2+2;
@@ -60,7 +60,7 @@ Console.Write("1+1={0},2+2={1}",a,b);
 结果输出 1+1=2,2+2=4 
 分析： {0} 代表a {1} 代表b  
 稍微思考下  就能理解
-</body>
+</pre>
 
 
 
