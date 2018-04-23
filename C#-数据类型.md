@@ -111,7 +111,8 @@ namespace hello
     };
 }
 </pre>
-
+### 指针类型（Pointer types）
+指针类型变量存储另一种类型的内存地址。C# 中的指针与 C 或 C++ 中的指针有相同的功能。
 
 
 
