@@ -38,3 +38,31 @@ C# 强大的编程功能
     LINQ 和 Lambda 表达式
     集成 Windows
 
+
+
+.Net 框架（.Net Framework）
+
+.Net 框架是一个创新的平台，能帮您编写出下面类型的应用程序：
+
+    Windows 应用程序
+    Web 应用程序
+    Web 服务
+
+.Net 框架应用程序是多平台的应用程序。框架的设计方式使它适用于下列各种语言：C#、C++、Visual Basic、Jscript、COBOL 等等。所有这些语言可以访问框架，彼此之间也可以互相交互。
+
+.Net 框架由一个巨大的代码库组成，用于 C# 等客户端语言。下面列出一些 .Net 框架的组件：
+
+    公共语言运行库（Common Language Runtime - CLR）
+    .Net 框架类库（.Net Framework Class Library）
+    公共语言规范（Common Language Specification）
+    通用类型系统（Common Type System）
+    元数据（Metadata）和组件（Assemblies）
+    Windows 窗体（Windows Forms）
+    ASP.Net 和 ASP.Net AJAX
+    ADO.Net
+    Windows 工作流基础（Windows Workflow Foundation - WF）
+    Windows 显示基础（Windows Presentation Foundation）
+    Windows 通信基础（Windows Communication Foundation - WCF）
+    LINQ
+
+如需了解每个组件的详细信息，请参阅微软（Microsoft）的文档。
