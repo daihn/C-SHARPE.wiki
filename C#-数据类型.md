@@ -67,6 +67,21 @@ namespace hello
 
 dynamic < variable_name > = value;
 <pre>
+using System;
 
+namespace hello
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            dynamic d = 20;
+        }
+    };
+}
 </pre>
+
+- 以上两点类似于c中的void *  
+
+
 
