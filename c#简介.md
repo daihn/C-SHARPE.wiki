@@ -1,4 +1,8 @@
 转载：http://www.runoob.com/csharp/csharp-intro.html
+建立工程的方式：https://jingyan.baidu.com/article/5552ef473d44f5518ffbc9fd.html
+
+
+
 
 C# 简介
 
