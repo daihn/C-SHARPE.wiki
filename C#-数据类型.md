@@ -6,8 +6,9 @@ C# 数据类型
     引用类型（Reference types）
     指针类型（Pointer types）
 详细的类型见：http://www.runoob.com/csharp/csharp-data-types.html  
-挑几个说一下：- byte是无符号的。（0\~255）  
-            - sbyte是有符号的。(-128\~127)
+挑几个说一下：
+- byte是无符号的。（0\~255）  
+- sbyte是有符号的。(-128\~127)
 
 demo1
 <pre>
