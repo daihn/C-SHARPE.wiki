@@ -39,8 +39,11 @@ namespace RectangleApplication
         {
             Rectangle rect = new Rectangle();
 
+
             rect.setLength(15);
             rect.setWidth(18);
+            rect.m_length = 14;
+
 
             rect.GetArea();
             rect.Display();
@@ -50,6 +53,7 @@ namespace RectangleApplication
 
 }
 </pre>
+- public在C#中没有：  ，实际使用中和C++是相同的。
 
 - C#{0}作用：  
 <pre>
