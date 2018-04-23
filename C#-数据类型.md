@@ -59,5 +59,14 @@ namespace hello
 }
 </pre>
 
+动态（Dynamic）类型
 
+您可以存储任何类型的值在动态数据类型变量中。这些变量的类型检查是在运行时发生的。
+
+声明动态类型的语法：
+
+dynamic < variable_name > = value;
+<pre>
+
+</pre>
 
