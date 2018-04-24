@@ -49,3 +49,9 @@ namespace hello
     };
 }
 </pre>
+
+
+- C# 交错数组
+您可以初始化一个交错数组，如下所示：
+int[][] scores = new int[2][]{new int[]{92,93,94},new int[]{85,66,87,88}};
+
