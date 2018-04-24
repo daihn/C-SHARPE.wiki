@@ -34,3 +34,43 @@ namespace hello
     };
 }
 </pre>
+
+按值传递参数
+按引用传递参数
+
+demo
+<pre>
+using System;
+
+namespace hello
+{
+    class Program
+    {
+        /// <summary>
+        ///  C#的引用用ref，RP
+        /// </summary>
+        /// <param name="a"></param>
+        /// <param name="b"></param>
+        public static void swap(ref int a,ref int b)
+        {
+            int temp = a;
+            a = b;
+            b = temp;
+        }
+
+
+        public static void Main(string[] args)
+        {
+            int a = 100;
+            int b = 200;
+
+            Console.WriteLine("a is {0},b is {1}", a, b);
+            swap(ref a,ref b);
+
+            Console.WriteLine("a is {0},b is {1}", a, b);
+            Console.ReadKey();
+        }
+   
+    };
+}
+</pre>
