@@ -15,3 +15,40 @@ C# 提供了下列内置的类型转换方法：
 - ToUInt16  把类型转换为 16 位无符号整数类型。
 - ToUInt32  把类型转换为 32 位无符号整数类型。
 - ToUInt64 把类型转换为 64 位无符号整数类型。
+<pre>
+using System;
+
+namespace hello
+{
+    class Program
+    {
+        public static void Main(string[] args)
+        {
+            try
+            {
+                /// 字符串转换为数字
+                string dateString = "20180424";
+                Console.WriteLine(Convert.ToInt16(dateString));
+
+
+                /// 数字转换为字符串
+                ulong num = 110;
+                Console.WriteLine(num.ToString());
+                
+                /// 异常项
+                string fuck = "李强是个好人";
+                Console.WriteLine(Convert.ToUInt64(fuck));
+            }
+            catch(Exception e)
+            {
+                Console.WriteLine(e);
+                Console.WriteLine("大连东软李强是个SB");
+                Console.WriteLine("一只仓库的狗，蒋涛的狗儿子");
+            }
+            Console.ReadKey();
+        }
+    };
+}
+</pre>
+
+
