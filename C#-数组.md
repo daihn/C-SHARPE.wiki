@@ -11,5 +11,41 @@
 
 demo
 <pre>
+using System;
 
+namespace hello
+{
+    class Program
+    {
+        public static void Main(string[] args)
+        {
+            int[,] array = new int[2,1];
+
+            int t = 0;
+            for (int i = 0; i < 2; i++)
+            {
+                for (int j = 0; j < 1; j++)
+                {
+                    array[i,j] = ++t;
+                }
+            }
+
+            foreach(int num in array)
+            {
+                Console.WriteLine(num);
+            }
+
+            for (int i = 0; i < 2; i++)
+            {
+                for (int j = 0; j < 1; j++)
+                {
+                    Console.WriteLine("a[{0}][{1}] == {2}", i , j , array[i, j]);
+                }
+            }
+           
+            Console.ReadKey();
+        }
+   
+    };
+}
 </pre>
