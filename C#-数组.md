@@ -90,3 +90,34 @@ int[][] a = new int[3][];
 a[0] = new int[] { 1,2,3 };  
 a[1] = new int[] { 4,5,6,7,8 };  
 a[2] = new int[] { 9, 10, 11, 12, 13, 14, 15, 16, 17, 18 };  
+
+- C# 传递数组给函数
+demo3  
+<pre>
+using System;
+
+namespace hello
+{
+    class Program
+    {
+        public static void print(int[] array)
+        {
+            foreach(decimal i in array)
+            {
+                Console.WriteLine(i);
+            }
+        }
+
+        public static void Main(string[] args)
+        {
+            int[] array = new int[] { 1, 2, 3, 4, 5 };
+
+            print(array);
+           
+            Console.ReadKey();
+        }
+   
+    };
+}
+</pre>
+
