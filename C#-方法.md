@@ -78,6 +78,37 @@ namespace hello
 - 按输出传递参数
 return 语句可用于只从函数中返回一个值。但是，可以使用 输出参数 来从函数中返回两个值。输出参数会把方法输出的数据赋给自己，其他方面与引用参数相似。
 <pre>
+using System;
+
+namespace hello
+{
+    class Program
+    {
+        /// <summary>
+        ///  C#的参数传出out，RP
+        /// </summary>
+        /// <param name="a"></param>
+        /// <param name="b"></param>
+        public static void swap(out int a)
+        {
+            a = 10;
+        }
+
+
+        public static void Main(string[] args)
+        {
+            int a = 100;
+            Console.WriteLine("a is {0}", a);
+
+
+            swap(out a);
+
+            Console.WriteLine("a is {0}", a);
+            Console.ReadKey();
+        }
+   
+    };
+}
 </pre>
 
 
