@@ -55,3 +55,31 @@ namespace hello
 您可以初始化一个交错数组，如下所示：
 int[][] scores = new int[2][]{new int[]{92,93,94},new int[]{85,66,87,88}};
 
+demo2
+<pre>
+using System;
+
+namespace hello
+{
+    class Program
+    {
+        public static void Main(string[] args)
+        {
+            int[][] array = new int[][] { new int[]{1,2}, new int[] {3,4} };
+
+            int t = 0;
+            for(int i=0;i<2;i++)
+            {
+                for(int j=0;j<2;j++)
+                {
+                    Console.WriteLine("array[{0}][{1}] == {2}", i, j, array[i][j]);
+                }
+            }
+            
+           
+            Console.ReadKey();
+        }
+   
+    };
+}
+</pre>
