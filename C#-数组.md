@@ -127,3 +127,40 @@ params 关键字
 在使用数组作为形参时，C# 提供了 params 关键字，使调用数组为形参的方法时，既可以传递数组实参，也可以传递一组数组元素。params 的使用格式为：
 
 public 返回类型 方法名称( params 类型名称[] 数组名称 )
+
+<pre>
+using System;
+
+namespace hello
+{
+    class Program
+    {
+        public static void change(params int[] array)
+        {
+            for (int i=0; i < array.Length; i++)
+            {
+                array[i]++;
+            }
+        }
+
+
+        public static void print(int[] array)
+        {
+            foreach(decimal i in array)
+            {
+                Console.WriteLine(i);
+            }
+        }
+
+        public static void Main(string[] args)
+        {
+            int[] array = new int[] { 1, 2, 3, 4, 5 };
+            change(array);
+            print(array);
+           
+            Console.ReadKey();
+        }
+   
+    };
+}
+</pre>
