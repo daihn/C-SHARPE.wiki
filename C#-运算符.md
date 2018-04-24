@@ -14,4 +14,27 @@ typeof()	返回 class 的类型。	typeof(StreamReader);
 ? :	条件表达式	如果条件为真 ? 则为 X : 否则为 Y
 is	判断对象是否为某一类型。	If( Ford is Car) // 检查 Ford 是否是 Car 类的一个对象。
 as	强制转换，即使转换失败也不会抛出异常。	Object obj = new StringReader("Hello");
-StringReader r = obj as StringReader; 
+StringReader r = obj as StringReader;
+demo  
+<pre>
+using System;
+
+namespace hello
+{
+
+    class fuck
+    { 
+    }
+
+    class Program
+    {
+        public static void Main(string[] args)
+        {
+            // typeof()  返回值为类的名称
+            Console.WriteLine(typeof(fuck));
+            Console.ReadKey();
+        }
+    };
+}
+</pre>
+- 其他的和c++语法基本一致。
