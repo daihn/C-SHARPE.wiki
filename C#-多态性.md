@@ -7,7 +7,39 @@ C# 提供了两种技术来实现静态多态性。分别为：函数重载，�
 
 demo：函数重载
 <pre>
+using System;
 
+namespace hello
+{
+    class Program
+    {
+        public void print(int i)
+        {
+            Console.WriteLine(i);
+        }
+
+        public void print(string str)
+        {
+            Console.WriteLine(str);
+        }
+
+        public void print(bool b)
+        {
+            Console.WriteLine(b);
+        }
+
+        public static void Main(string[] args)
+        {
+            Program p = new Program();
+
+            p.print(10);
+            p.print("fuck");
+            p.print(true);
+
+            Console.ReadKey();
+        }
+    }
+}
 </pre>
 
 
