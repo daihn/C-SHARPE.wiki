@@ -59,3 +59,41 @@ namespace FileApplication
     }
 }
 </pre>
+
+write example  
+<pre>
+using System;
+using System.IO;
+
+namespace FileApplication
+{
+    class Program
+    {
+        public static void Main(string[] args)
+        {
+            try
+            {
+                string[] name = { "LiLei", "HanMeiMei", "Jim"};
+
+                using (StreamWriter sw = new StreamWriter(@"D:\2.txt"))
+                {
+                    foreach(string str in name)
+                    {
+                        sw.WriteLine(str);
+                    }
+                }
+            }
+            catch(Exception e)
+            {
+                Console.WriteLine("The file could not be write:");
+                Console.WriteLine(e.Message);
+            }
+            finally
+            {
+                Console.WriteLine("write over");
+                Console.ReadKey();
+            }
+        }
+    }
+}
+</pre>
