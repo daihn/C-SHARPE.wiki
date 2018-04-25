@@ -164,3 +164,5 @@ namespace hello
     };
 }
 </pre>
+
+****params关键字后面不能有其他参数了。
