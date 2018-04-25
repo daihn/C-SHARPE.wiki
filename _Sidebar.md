@@ -20,4 +20,5 @@
     * [C#结构体](https://github.com/daihn/C-SHARPE/wiki/C%23-%E7%BB%93%E6%9E%84%E4%BD%93%EF%BC%88Struct%EF%BC%89)
     * [C#枚举](https://github.com/daihn/C-SHARPE/wiki/C%23-%E6%9E%9A%E4%B8%BE%EF%BC%88Enum%EF%BC%89)
     * [继承](https://github.com/daihn/C-SHARPE/wiki/C%23-%E7%BB%A7%E6%89%BF)
+    * [多态]（https://github.com/daihn/C-SHARPE/wiki/C%23-%E5%A4%9A%E6%80%81%E6%80%A7）
     
