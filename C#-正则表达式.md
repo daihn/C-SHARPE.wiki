@@ -19,5 +19,22 @@
 太JB难了，详见http://www.runoob.com/csharp/csharp-regular-expressions.html
 百度百科讲的也不错。https://baike.baidu.com/item/%E6%AD%A3%E5%88%99%E8%A1%A8%E8%BE%BE%E5%BC%8F/1700215?fr=aladdin
 
+<pre>
+using System;
+using System.Text.RegularExpressions;
+
+public class Example
+{
+   public static void Main()
+   {
+      string input = "1851 1999 1950 1905 2003 2005 1925";
+      string pattern = @"(?<=19)\d{2}\b";
+
+      foreach (Match match in Regex.Matches(input, pattern))
+         Console.WriteLine(match.Value);
+   }
+}
+</pre>
+
 
 
