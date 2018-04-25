@@ -13,3 +13,7 @@
 - System.InvalidCastException	:grinning: 处理在类型转换期间生成的错误。
 - System.OutOfMemoryException	:grinning: 处理空闲内存不足生成的错误。
 - System.StackOverflowException	:grinning: 处理栈溢出生成的错误。
+
+try catch finally 和c++相同  
+
+- 创建用户自定义异常
