@@ -97,5 +97,52 @@ namespace hello
 
 demo  
 <pre>
+using System;
 
+namespace hello
+{
+
+    class Father
+    {
+        public virtual void print()
+        {
+            Console.WriteLine("I'father");
+        }
+
+        public void fuck()
+        {
+            Console.WriteLine("you must use it");
+        }
+    }
+
+    class Son : Father
+    {
+        public override void print()
+        {
+            Console.WriteLine("I'm son");
+        }
+
+        public void fuck()
+        {
+            Console.WriteLine("fuck");
+        }
+    }
+    class Program
+    {
+        public static void Main(string[] args)
+        {
+            // 这种情况是一样效果的
+            Son son = new Son();
+            son.print();
+            son.fuck();
+
+            // 这种情况的时候virtual似乎才有那么点用，override
+            Father father = new Son();
+            father.print();
+            father.fuck();
+
+            Console.ReadKey();
+        }
+    }
+}
 </pre>
