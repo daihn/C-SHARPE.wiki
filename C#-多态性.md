@@ -51,4 +51,42 @@ C# 允许您使用关键字 abstract 创建抽象类，用于提供接口的部�
     您不能在一个抽象类外部声明一个抽象方法。  
     通过在类定义前面放置关键字 sealed，可以将类声明为密封类。当一个类被声明为 sealed 时，它不能被继承。抽象类不能被声明为 sealed。  
 
+<pre>
+using System;
 
+namespace hello
+{
+    class Program
+    {
+        public static void Main(string[] args)
+        {
+            Rectangle rc = new Rectangle(14);
+            int area = rc.GetArea();
+
+            Console.WriteLine(area);
+            Console.ReadKey();
+        }
+    }
+    abstract class Shape
+    {
+        public abstract int GetArea();
+    }
+
+    class Rectangle : Shape
+    {
+        public Rectangle(int a=10, int b=10)
+        {
+            width = a;
+            length = b;
+        }
+
+        public int width;
+        public int length;
+
+        public override int GetArea()
+        {
+            return width * length;
+        }
+    }
+}+
+</pre>
