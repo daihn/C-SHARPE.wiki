@@ -24,3 +24,51 @@ Array 类的方法
 - SetValue(Object, Int32)   :smile: 给一维数组中指定位置的元素设置值。索引由一个 32 位整数指定。
 - Sort(Array)               :grinning: 使用数组的每个元素的 IComparable 实现来排序整个一维数组中的元素。
 - ToString                  :grinning: 返回一个表示当前对象的字符串。从对象（Object）继承。
+
+  
+demo
+<pre>
+using System;
+
+namespace hello
+{
+    class Program
+    {
+        void print(params int[] array)
+        {
+            foreach(decimal i in array)
+            {
+                Console.Write(i + "  ");
+            }
+            Console.WriteLine();
+        }
+
+        public static void Main(string[] args)
+        {
+            int[] list = { 23, 56, 3, 12, 34, 12, 22, 3333, 25, 78, 9, 0, 11};
+
+            //sort before
+            Console.WriteLine("Sort before");
+            foreach(decimal i in list)
+            {
+                Console.Write(i + "  ");
+            }
+            Console.WriteLine();
+
+            Program p = new Program();
+            // sort
+            Console.WriteLine("Sort");
+            Array.Sort(list);
+            p.print(list);
+
+
+            //reverse
+            Console.WriteLine("Reverse");
+            Array.Reverse(list);
+            p.print(list);
+
+            Console.ReadKey();
+        }
+    };
+}
+</pre>
