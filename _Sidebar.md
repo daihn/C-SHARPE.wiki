@@ -1,4 +1,4 @@
-* 1.C#学习
+* * 1.C#学习
   * 基本语法
     * [C#简介](https://github.com/daihn/C-SHARPE/wiki/c%23%E7%AE%80%E4%BB%8B)
     * [入门小例子](https://github.com/daihn/C-SHARPE/wiki/C%23-%E5%9F%BA%E6%9C%AC%E8%AF%AD%E6%B3%95)
@@ -25,3 +25,4 @@
     * [C# 命名空间](https://github.com/daihn/C-SHARPE/wiki/C%23-%E5%91%BD%E5%90%8D%E7%A9%BA%E9%97%B4%EF%BC%88Namespace%EF%BC%89)   
     * [C#预处理器](https://github.com/daihn/C-SHARPE/wiki/C%23-%E9%A2%84%E5%A4%84%E7%90%86%E5%99%A8%E6%8C%87%E4%BB%A4)
     * [正则表达式](https://github.com/daihn/C-SHARPE/wiki/C%23-%E6%AD%A3%E5%88%99%E8%A1%A8%E8%BE%BE%E5%BC%8F)
+    * [异常处理](https://github.com/daihn/C-SHARPE/wiki/C%23-%E5%BC%82%E5%B8%B8%E5%A4%84%E7%90%86)
