@@ -97,3 +97,29 @@ namespace FileApplication
     }
 }
 </pre>
+
+<pre>
+using System;
+using System.IO;
+
+namespace WindowsFileApplication
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            // 创建一个 DirectoryInfo 对象
+            DirectoryInfo mydir = new DirectoryInfo(@"c:\Windows");
+
+            // 获取目录中的文件以及它们的名称和大小
+            FileInfo[] f = mydir.GetFiles();
+            foreach (FileInfo file in f)
+            {
+                Console.WriteLine("File Name: {0} Size: {1}",
+                    file.Name, file.Length);
+            }
+            Console.ReadKey();
+        }
+    }
+}
+</pre>
