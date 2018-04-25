@@ -1,2 +1,25 @@
-一个 文件 是一个存储在磁盘中带有指定名称和目录路径的数据集合。当打开文件进行读写时，它变成一个流。
-从根本上说，流是通过通信路径传递的字节序列。有两个主要的流：输入流 和 输出流。输入流用于从文件读取数据（写操作），输出流用于向文件写入数据（读操作）。
+一个 文件 是一个存储在磁盘中带有指定名称和目录路径的数据集合。   
+当打开文件进行读写时，它变成一个流。 从根本上说，流是通过通信路径传递的字节序列。  
+有两个主要的流：输入流 和 输出流。输入流用于从文件读取数据（写操作），输出流用于向文件写入数据（读操作）。
+
+C# I/O 类
+
+System.IO 命名空间有各种不同的类，用于执行各种文件操作，如创建和删除文件、读取或写入文件，关闭文件等。
+
+下表列出了一些 System.IO 命名空间中常用的非抽象类：
+I/O 类	描述
+- BinaryReader	:grinning: 从二进制流读取原始数据。  
+- BinaryWriter	:grinning: 以二进制格式写入原始数据。  
+- BufferedStream :grinning: 字节流的临时存储。  
+- Directory	:grinning: 有助于操作目录结构。  
+- DirectoryInfo	:grinning: 用于对目录执行操作。  
+- DriveInfo	:grinning: 提供驱动器的信息。  
+- File	:grinning: 有助于处理文件。  
+- FileInfo	:grinning: 用于对文件执行操作。  
+- FileStream	:grinning: 用于文件中任何位置的读写。  
+- MemoryStream	:grinning: 用于随机访问存储在内存中的数据流。 
+- Path	:grinning: 对路径信息执行操作。  
+- StreamReader	:grinning: 用于从字节流中读取字符。  
+- StreamWriter	:grinning: 用于向一个流中写入字符。  
+- StringReader	:grinning: 用于读取字符串缓冲区。  
+- StringWriter	:grinning: 用于写入字符串缓冲区。  
