@@ -18,5 +18,5 @@
     * [方法](https://github.com/daihn/C-SHARPE/wiki/C%23-%E6%96%B9%E6%B3%95)
     * [字符串](https://github.com/daihn/C-SHARPE/wiki/C%23-%E5%AD%97%E7%AC%A6%E4%B8%B2%EF%BC%88String%EF%BC%89)
     * [C#结构体](https://github.com/daihn/C-SHARPE/wiki/C%23-%E7%BB%93%E6%9E%84%E4%BD%93%EF%BC%88Struct%EF%BC%89)
-   
+    * [C#枚举](https://github.com/daihn/C-SHARPE/wiki/C%23-%E6%9E%9A%E4%B8%BE%EF%BC%88Enum%EF%BC%89)
     
