@@ -1,8 +1,9 @@
 * 1.C#学习
   * 基本语法
     * [C#简介](https://github.com/daihn/C-SHARPE/wiki/c%23%E7%AE%80%E4%BB%8B)
-    * [注释](https://github.com/daihn/C-SHARPE/wiki/C%23%E6%B3%A8%E9%87%8A)
     * [入门小例子](https://github.com/daihn/C-SHARPE/wiki/C%23-%E5%9F%BA%E6%9C%AC%E8%AF%AD%E6%B3%95)
+    * [Main函数剖析](https://github.com/daihn/C-SHARPE/wiki/C%23%E4%B8%BB%E5%87%BD%E6%95%B0%E5%89%96%E6%9E%90)
+    * [注释](https://github.com/daihn/C-SHARPE/wiki/C%23%E6%B3%A8%E9%87%8A)
     * [输出](https://github.com/daihn/C-SHARPE/wiki/输出语句)
     * [C#数据类型](https://github.com/daihn/C-SHARPE/wiki/C%23-%E6%95%B0%E6%8D%AE%E7%B1%BB%E5%9E%8B)    
     * [类型转换](https://github.com/daihn/C-SHARPE/wiki/C%23-%E7%B1%BB%E5%9E%8B%E8%BD%AC%E6%8D%A2)
