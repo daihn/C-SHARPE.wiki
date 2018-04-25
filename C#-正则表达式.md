@@ -16,5 +16,7 @@
 
  ![image](https://github.com/daihn/C-SHARPE/blob/master/1.PNG)
 
+太JB难了，详见http://www.runoob.com/csharp/csharp-regular-expressions.html
+
 
 
