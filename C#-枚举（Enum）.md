@@ -22,3 +22,36 @@ public enum Days
     Workdays = Monday | Tuesday | Wednesday | Tuesday | Friday, //0011 1110
 }
 </pre>
+
+
+demo  
+<pre>
+using System;
+
+public enum Days
+{
+    Monday,
+    Thesday,
+    Wednesday,
+    Thuresday,
+    Friday,
+    Saturday,
+    Sunday,
+}
+
+
+namespace hello
+{
+    class Program
+    {
+        public static void Main(string[] args)
+        {
+            Days day = Days.Wednesday;
+
+            Console.WriteLine(day);
+
+            Console.ReadKey();
+        }
+    };
+}
+</pre>
