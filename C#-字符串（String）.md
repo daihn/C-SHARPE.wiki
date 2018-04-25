@@ -141,7 +141,12 @@ namespace hello
             // get sub string
             string str4 = str1.Substring(2);
             Console.WriteLine(str4);
-
+            
+            // ToString
+            DateTime currentTime = new DateTime();
+            currentTime = System.DateTime.Now;
+            string str = currentTime.ToString("yy/MM/dd  hh-mm-ss");
+            Console.WriteLine(str);
 
             Console.ReadKey();
         }
