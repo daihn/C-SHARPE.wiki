@@ -16,6 +16,7 @@
     * [数组](https://github.com/daihn/C-SHARPE/wiki/C%23-%E6%95%B0%E7%BB%84)
     * [Array](https://github.com/daihn/C-SHARPE/wiki/Array%E6%95%B0%E7%BB%84)
     * [方法](https://github.com/daihn/C-SHARPE/wiki/C%23-%E6%96%B9%E6%B3%95)
-
+    * [string](https://github.com/daihn/C-SHARPE/wiki/C%23-%E5%AD%97%E7%AC%A6%E4%B8%B2%EF%BC%88String%EF%BC%89)
+   
    
     
