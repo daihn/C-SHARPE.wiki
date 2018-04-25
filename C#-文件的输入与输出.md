@@ -23,3 +23,7 @@ I/O 类	描述
 - StreamWriter	:grinning: 用于向一个流中写入字符。  
 - StringReader	:grinning: 用于读取字符串缓冲区。  
 - StringWriter	:grinning: 用于写入字符串缓冲区。  
+
+- C# 文本文件的读写实例
+<pre>
+</pre>
