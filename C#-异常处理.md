@@ -5,3 +5,11 @@
 - finally：finally 块用于执行给定的语句，不管异常是否被抛出都会执行。例如，如果您打开一个文件，不管是否出现异常文件都要被关闭。
 - throw：当问题出现时，程序抛出一个异常。使用 throw 关键字来完成。
 
+- System.IO.IOException	处理 I/O 错误。
+- System.IndexOutOfRangeException :grinning: 处理当方法指向超出范围的数组索引时生成的错误。
+- System.ArrayTypeMismatchException:grinning: 处理当数组类型不匹配时生成的错误。
+- System.NullReferenceException:grinning: 	处理当依从一个空对象时生成的错误。
+- System.DivideByZeroException	:grinning: 处理当除以零时生成的错误。
+- System.InvalidCastException	:grinning: 处理在类型转换期间生成的错误。
+- System.OutOfMemoryException	:grinning: 处理空闲内存不足生成的错误。
+- System.StackOverflowException	:grinning: 处理栈溢出生成的错误。
