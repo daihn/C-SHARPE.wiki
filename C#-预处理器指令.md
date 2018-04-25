@@ -14,4 +14,31 @@ C# 预处理器指令列表
 #error	:grinning: 它允许从代码的指定位置生成一个错误。  
 #warning :grinning: 它允许从代码的指定位置生成一级警告。  
 #region	:grinning: 它可以让您在使用 Visual Studio Code Editor 的大纲特性时，指定一个可展开或折叠的代码块。  
-#endregion:grinning: 它标识着 #region 块的结束。  
+#endregion:grinning: 它标识着 #region 块的结束。 
+
+<pre>
+#define PI
+using System;
+
+namespace hello
+{
+    class Program
+    {
+        public static void Main(string[] args)
+        {
+            #if(PI)
+            {
+                Console.WriteLine("PI is defined");
+            }
+            #else
+            {
+                Console.WriteLine("PI is not defined");
+            }
+            #endif
+            {
+                Console.ReadKey();
+            }
+        }
+    }
+}
+</pre> 
