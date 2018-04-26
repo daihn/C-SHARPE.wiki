@@ -44,5 +44,35 @@ class TestDelegate
 
 使用委托的这个有用的特点，您可以创建一个委托被调用时要调用的方法的调用列表。这被称为委托的 多播（multicasting），也叫组播。
 <pre>
+using System;
 
+delegate int MulDelegateTest(int n);
+class NumberChanger
+{
+    public static int num = 10;
+
+    public static int AddNumber(int n)
+    {
+        return num += n;
+    }
+    public static int MulNumber(int n)
+    {
+        return num *= n;
+    }
+
+    public static void Main(string[] args)
+    {
+        MulDelegateTest mg;
+        MulDelegateTest mg1 = new MulDelegateTest(AddNumber);
+        MulDelegateTest mg2 = new MulDelegateTest(MulNumber);
+        mg = mg1;
+        mg += mg2;
+
+        mg(15);        // ((10 + 15) * 15) = 375 
+
+        Console.WriteLine(NumberChanger.num);
+        Console.ReadKey();
+    }
+
+}
 </pre>
