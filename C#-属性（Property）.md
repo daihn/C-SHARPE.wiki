@@ -8,15 +8,72 @@
 
 <pre>
 // 声明类型为 string 的 Code 属性
-public string Code
+using System;
+
+class Test
 {
-   get
-   {
-      return code;
-   }
-   set
-   {
-      code = value;
-   }
+    private string name = "unknow";
+    private string code = "001";
+    private int age = 0;
+
+   public string Name
+    {
+        get
+        {
+            return name;
+        }
+
+        set
+        {
+            name = value;
+        }
+    }
+
+    public string Code
+    {
+        set
+        {
+            code = value;
+        }
+        get
+        {
+            return code;
+        }
+    }
+    
+    public int Age
+    {
+        set
+        {
+            age = value;
+        }
+        get
+        {
+            return age;
+        }
+    }
+
+    public override string ToString()
+    {
+        return "Code = " + Code + ", Name = " + Name + ", Age = " + Age;
+    }
+
+    public static void Main(string[] args)
+    {
+        Test t = new Test();
+        t.Code = "002";
+        t.Name = "LiLei";
+        t.Age = 18;
+
+        string str1 = t.ToString();
+        Console.WriteLine(str1);
+
+        t.Age++;
+
+        string str2 = t.ToString();
+        Console.WriteLine(str2);
+
+        Console.ReadKey();
+    }
 }
 </pre>
