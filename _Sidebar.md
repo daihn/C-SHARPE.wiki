@@ -34,3 +34,7 @@
     * [委托](https://github.com/daihn/C-SHARPE/wiki/C%23-%E5%A7%94%E6%89%98%EF%BC%88Delegate%EF%BC%89)
     * [事件](https://github.com/daihn/C-SHARPE/wiki/C%23-%E4%BA%8B%E4%BB%B6%EF%BC%88Event%EF%BC%89)
     * [集合](https://github.com/daihn/C-SHARPE/wiki/C%23-%E9%9B%86%E5%90%88%EF%BC%88Collection%EF%BC%89)
+    * [泛型](https://github.com/daihn/C-SHARPE/wiki/C%23-%E6%B3%9B%E5%9E%8B%EF%BC%88Generic%EF%BC%89)
+    * [匿名](https://github.com/daihn/C-SHARPE/wiki/C%23-%E5%8C%BF%E5%90%8D%E6%96%B9%E6%B3%95)
+    * [不安全代码](https://github.com/daihn/C-SHARPE/wiki/C%23-%E4%B8%8D%E5%AE%89%E5%85%A8%E4%BB%A3%E7%A0%81)
+    * [多线程](https://github.com/daihn/C-SHARPE/wiki/C%23-%E5%A4%9A%E7%BA%BF%E7%A8%8B)
