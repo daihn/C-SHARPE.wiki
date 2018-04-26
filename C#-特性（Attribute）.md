@@ -71,3 +71,5 @@ public class Test
     }
 }
 </pre>
+
+- 创建自定义特性（Attribute）
