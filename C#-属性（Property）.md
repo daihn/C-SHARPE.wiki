@@ -80,4 +80,90 @@ class Test
 
 - 抽象属性（Abstract Properties）
 
-抽象类可拥有抽象属性，这些属性应在派生类中被实现
+抽象类可拥有抽象属性，这些属性应在派生类中被实现  
+<pre>
+using System;
+
+public abstract class People
+{
+    public abstract string Name
+    {
+        set;
+        get;
+    }
+    public abstract int Age
+    {
+        set;
+        get;
+    }
+}
+
+class Student : People
+{
+    public override string Name
+    {
+        get
+        {
+            return name;
+        }
+  
+        set
+        {
+            name = value;
+        }
+    }
+
+    public override int Age
+    {
+        get
+        {
+            return age;
+        }
+
+        set
+        {
+            age = value;
+        }
+    }
+
+    public string Code
+    {
+        set
+        {
+            code = value;
+        }
+        get
+        {
+            return code;
+        }
+    }
+
+    private string name;
+    private int age;
+    private string code;
+
+    public override string ToString()
+    {
+        return "Code = " + code + "  " + "Name = " + name + "  " + "Age = " + age + "  ";
+    }
+
+    public static void Main(string[] args)
+    {
+        Student t = new Student();
+
+        t.Code = "001";
+        t.Age = 18;
+        t.Name = "HanMeiMei";
+        string str = t.ToString();
+        Console.WriteLine(str);
+
+        t.Age++;
+        str = t.ToString();
+        Console.WriteLine(str);
+
+        Console.ReadKey();
+    }
+}
+</pre>
+
+总结：大同小异。
