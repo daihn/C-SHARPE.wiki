@@ -77,3 +77,7 @@ class Test
     }
 }
 </pre>
+
+- 抽象属性（Abstract Properties）
+
+抽象类可拥有抽象属性，这些属性应在派生类中被实现
