@@ -46,3 +46,28 @@ namespace hello
 
 - Obsolete
 这个预定义特性标记了不应被使用的程序实体。它可以让您通知编译器丢弃某个特定的目标元素。例如，当一个新方法被用在一个类中，但是您仍然想要保持类中的旧方法，您可以通过显示一个应该使用新方法，而不是旧方法的消息，来把它标记为 obsolete（过时的）。  
+
+obsolete 表示该函数被弃用掉了  
+<pre>
+using System;
+
+public class Test
+{
+    [Obsolete("Don't use the old function",true)]
+    public static void OldMessage()
+    {
+        Console.WriteLine("Old Message is called");
+    }
+
+    public static void NewMessage()
+    {
+        Console.WriteLine("New Message is called");
+    }
+
+    public static void Main(string[] args)
+    {
+        NewMessage();
+        Console.ReadKey();
+    }
+}
+</pre>
