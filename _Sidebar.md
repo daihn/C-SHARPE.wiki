@@ -32,3 +32,5 @@
     * [C#属性](https://github.com/daihn/C-SHARPE/wiki/C%23-%E5%B1%9E%E6%80%A7%EF%BC%88Property%EF%BC%89)
     * [索引器](https://github.com/daihn/C-SHARPE/wiki/C%23-%E7%B4%A2%E5%BC%95%E5%99%A8%EF%BC%88Indexer%EF%BC%89)
     * [委托](https://github.com/daihn/C-SHARPE/wiki/C%23-%E5%A7%94%E6%89%98%EF%BC%88Delegate%EF%BC%89)
+    * [事件](https://github.com/daihn/C-SHARPE/wiki/C%23-%E4%BA%8B%E4%BB%B6%EF%BC%88Event%EF%BC%89)
+    * [集合](https://github.com/daihn/C-SHARPE/wiki/C%23-%E9%9B%86%E5%90%88%EF%BC%88Collection%EF%BC%89)
