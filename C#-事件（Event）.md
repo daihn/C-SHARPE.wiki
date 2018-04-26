@@ -7,3 +7,78 @@
 发布器（publisher） 是一个包含事件和委托定义的对象。事件和委托之间的联系也定义在这个对象中。发布器（publisher）类的对象调用这个事件，并通知其他的对象。
 
 订阅器（subscriber） 是一个接受事件并提供事件处理程序的对象。在发布器（publisher）类中的委托调用订阅器（subscriber）类中的方法（事件处理程序）。
+
+<pre>
+using System;
+
+namespace SimpleEvent
+{
+    class TestEvent
+    {
+        private int value;
+
+        // 做一个委托
+        public delegate void NumManipulationHandler();
+
+        // 声明事件
+        public event NumManipulationHandler ChangeNum;
+
+
+        public TestEvent()
+        {
+            value = 10;
+            OnChangeNum();
+        }
+
+
+        protected virtual void OnChangeNum()
+        {
+            if(ChangeNum != null)
+            {
+                ChangeNum();
+            }
+            else
+            {
+                Console.WriteLine("Event is not call");
+            }
+        }
+
+        public void SetValue(int n)
+        {
+            if (value != n)
+            {
+                OnChangeNum();
+            }
+            else
+            {
+               // Console.WriteLine("Not to set value");
+            }
+        }
+
+    }
+
+    class SubscribeEvent
+    {
+        public void printf()
+        {
+            Console.WriteLine("event call");
+        }
+    }
+
+    public class MainClass
+    {
+        public static void Main(string[] args)
+        {
+            TestEvent fuck = new TestEvent();
+            SubscribeEvent sub = new SubscribeEvent();
+            fuck.ChangeNum += new TestEvent.NumManipulationHandler(sub.printf);
+
+            fuck.SetValue(1);
+            fuck.SetValue(10);
+
+            Console.ReadKey();
+        }
+
+    }
+}
+</pre>
