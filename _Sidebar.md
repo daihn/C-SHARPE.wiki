@@ -1,4 +1,4 @@
-* * 1.C#学习
+### 1.C#学习
   * 基本语法
     * [C#简介](https://github.com/daihn/C-SHARPE/wiki/c%23%E7%AE%80%E4%BB%8B)
     * [入门小例子](https://github.com/daihn/C-SHARPE/wiki/C%23-%E5%9F%BA%E6%9C%AC%E8%AF%AD%E6%B3%95)
