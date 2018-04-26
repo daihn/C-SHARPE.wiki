@@ -11,31 +11,34 @@ C# 特性（Attribute）
 #define DEBUG
 using System;
 using System.Diagnostics;
-public class Myclass
+
+namespace hello
 {
-    // 没有定义DEBUG则下面程序是不会执行的
-    [Conditional("DEBUG")]
-    public static void Message(string msg)
+    public class Test
     {
-        Console.WriteLine(msg);
-    }
-}
-class Test
-{
-    static void function1()
-    {
-        Myclass.Message("In Function 1.");
-        function2();
-    }
-    static void function2()
-    {
-        Myclass.Message("In Function 2.");
-    }
-    public static void Main()
-    {
-        Myclass.Message("In Main function.");
-        function1();
-        Console.ReadKey();
+        [Conditional("DEBUG")]
+        public static void Message(string str)
+        {
+            Console.WriteLine(str);
+        }
+
+        public static void function1(string str)
+        {
+            Message(str);
+            function2("In the Function2");
+        }
+
+        public static void function2(string str)
+        {
+            Message(str);
+        }
+
+        public static void Main(string[] args)
+        {
+            Message("In the Main function");
+            function1("In the Function1");
+            Console.ReadKey();
+        }
     }
 }
 
