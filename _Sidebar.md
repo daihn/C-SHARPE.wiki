@@ -1,6 +1,6 @@
 ### 1.C#学习
   ###### 入门书籍：
-    * [C#图解教程](https://www.cnblogs.com/wangprince2017/p/7750841.html)
+  * [C#图解教程](https://www.cnblogs.com/wangprince2017/p/7750841.html)
 
 
   * 基本语法
