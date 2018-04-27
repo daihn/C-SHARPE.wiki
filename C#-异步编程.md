@@ -20,4 +20,58 @@
 - 调用方法（calling method）:该方法调用异步方法，然后在异步方法（可能在相同的线程，也可能在不同的线程）执行其任务的时候继续执行
 - 异步（async）方法：该方法异步执行其工作，然后立即返回到调用方法
 - await表达式：用于异步方法内部，指明需要异步执行的任务。一个异步方法可以包含任意多个await表达式，不过如果一个都不包含的话编译器会发出警告
+一个小李子  
+<pre>
+using System;
+using System.Threading;
+using System.Threading.Tasks;
 
+class MyClass
+{
+    public static void PrintA()
+    {
+        for(int i =0; i < 1000000; i++)
+        {
+            Console.WriteLine("A");
+        }
+    }
+
+    public static void PrintB()
+    {
+        for (int i = 0; i < 1000000; i++)
+        {
+            Console.WriteLine("B");
+        }
+    }
+
+    public static async Task RunA()
+    {        
+        await Task.Run(() => PrintA());
+    }
+
+    public static async Task RunB()
+    {
+        await Task.Run(() => PrintB());
+    }
+
+    public static void Main(string[] args)
+    {
+        Task ta = RunA();
+        Task tb = RunB();
+        try
+        {
+            ta.Start();
+            tb.Start();
+
+        }
+        catch (Exception e)
+        {
+            Console.WriteLine(e.Message);
+        }
+        
+        Console.WriteLine("Thread is run over");
+
+        Console.ReadLine();
+    }
+}
+</pre>
