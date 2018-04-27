@@ -1,4 +1,8 @@
 ### 1.C#学习
+  ###### 入门书籍：
+    * [C#图解教程](https://www.cnblogs.com/wangprince2017/p/7750841.html)
+
+
   * 基本语法
     * [C#简介](https://github.com/daihn/C-SHARPE/wiki/c%23%E7%AE%80%E4%BB%8B)
     * [入门小例子](https://github.com/daihn/C-SHARPE/wiki/C%23-%E5%9F%BA%E6%9C%AC%E8%AF%AD%E6%B3%95)
