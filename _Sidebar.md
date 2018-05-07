@@ -41,7 +41,7 @@
     * [泛型](https://github.com/daihn/C-SHARPE/wiki/C%23-%E6%B3%9B%E5%9E%8B%EF%BC%88Generic%EF%BC%89)
     * [匿名](https://github.com/daihn/C-SHARPE/wiki/C%23-%E5%8C%BF%E5%90%8D%E6%96%B9%E6%B3%95)
     * [不安全代码](https://github.com/daihn/C-SHARPE/wiki/C%23-%E4%B8%8D%E5%AE%89%E5%85%A8%E4%BB%A3%E7%A0%81)
-    * [多线程](https://github.com/daihn/C-SHARPE/wiki/C%23-%E5%A4%9A%E7%BA%BF%E7%A8%8B)
+    * [多线程](https://github.com/daihn/C-SHARPE/wiki/C%23-%E5%A4%9A%E7%BA%BF%E7%A8%8B)  
 
-### C#入门经典
-    * [.NET介绍](https://github.com/daihn/C-SHARPE/wiki/.NET-Framework%E4%BB%8B%E7%BB%8D)
+  ###### C#入门经典  ：
+  * [.NET简介](https://github.com/daihn/C-SHARPE/wiki/.NET-Framework%E4%BB%8B%E7%BB%8D)
