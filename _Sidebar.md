@@ -45,3 +45,4 @@
 
   ###### C#入门经典  ：
   * [.NET简介](https://github.com/daihn/C-SHARPE/wiki/.NET-Framework%E4%BB%8B%E7%BB%8D)
+  * [C#编写程序](https://github.com/daihn/C-SHARPE/wiki/%E7%BC%96%E5%86%99C%23%E7%A8%8B%E5%BA%8F)
