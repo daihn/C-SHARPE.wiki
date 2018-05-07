@@ -44,4 +44,4 @@
     * [多线程](https://github.com/daihn/C-SHARPE/wiki/C%23-%E5%A4%9A%E7%BA%BF%E7%A8%8B)
 
 ### C#入门经典
-    * [.NET介绍]()
+    * [.NET介绍](https://github.com/daihn/C-SHARPE/wiki/.NET-Framework%E4%BB%8B%E7%BB%8D)
