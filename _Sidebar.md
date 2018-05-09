@@ -48,3 +48,4 @@
   * [C#编写程序](https://github.com/daihn/C-SHARPE/wiki/%E7%BC%96%E5%86%99C%23%E7%A8%8B%E5%BA%8F)
   * [变量和表达式](https://github.com/daihn/C-SHARPE/wiki/%E5%8F%98%E9%87%8F%E5%92%8C%E8%A1%A8%E8%BE%BE%E5%BC%8F)
   * [流程控制](https://github.com/daihn/C-SHARPE/wiki/%E6%B5%81%E7%A8%8B%E6%8E%A7%E5%88%B6)
+  * [面向对象](https://github.com/daihn/C-SHARPE/wiki/%E9%9D%A2%E5%90%91%E5%AF%B9%E8%B1%A1)
