@@ -45,7 +45,7 @@
   
   #### C#winform学习  ：
     * [winform控件] 
-      *[winform简介](https://github.com/daihn/C-SHARPE/wiki/winform简介)
+      * [winform简介](https://github.com/daihn/C-SHARPE/wiki/winform简介)
 
 
   ###### C#入门经典  ：
