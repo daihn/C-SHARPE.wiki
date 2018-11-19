@@ -44,7 +44,8 @@
     * [多线程](https://github.com/daihn/C-SHARPE/wiki/C%23-%E5%A4%9A%E7%BA%BF%E7%A8%8B)  
   
   #### C#winform学习  ：
-    * [winform简介]
+    * [winform控件]
+      *[winform简介]
 
 
   ###### C#入门经典  ：
